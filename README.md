@@ -54,3 +54,5 @@ Layout: `src/elk/` (framing, protocol, TCP/TLS client), `src/app.js`
 Apache-2.0 (`LICENSE`). The protocol logic is ported from
 [elkm1-lib](https://github.com/gwww/elkm1) 2.2.15 by Glenn Waters and
 contributors (MIT): see `THIRD_PARTY_NOTICES.md`.
+
+ELK and its logo are trademarks of ELK Products, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by ELK Products, Inc.

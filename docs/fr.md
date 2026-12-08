@@ -171,3 +171,5 @@ configuration, ou appuyez sur **Tester la connexion** pour un nouvel essai
 - **« envoyée, sans confirmation »** : une zone était ouverte, le code n'a pas
   de droit sur ce secteur, ou la centrale n'a pas signalé le changement ;
   l'état est relu 2 s plus tard.
+
+ELK et son logo sont des marques d'ELK Products, Inc. Cette intégration est non officielle, sans lien avec ELK Products, Inc. ni approuvée par ELK Products, Inc.

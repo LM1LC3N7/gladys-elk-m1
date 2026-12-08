@@ -154,3 +154,5 @@ it works).
 - **"sent, without confirmation"**: a zone was open, the code has no right on
   this area, or the panel did not report the change; the state is read
   again 2 s later.
+
+ELK and its logo are trademarks of ELK Products, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by ELK Products, Inc.

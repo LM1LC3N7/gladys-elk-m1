@@ -74,3 +74,5 @@ reported invalid (IC) right after a command never sent again by itself;
 reconnection with growing waits (10 s to 5 min), kept across restarts; a
 flood or too many malformed lines cut the link; the thermostats read only;
 no lights, tasks, counters, settings, keypads, users or zone bypass.
+
+ELK and its logo are trademarks of ELK Products, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by ELK Products, Inc.

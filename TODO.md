@@ -208,3 +208,4 @@ up to date at the end of every milestone.
 ## Next patch
 
 - Migration review minors: see `_lots/migration-reviews/w16-gladys-elk-m1-r1.md`.
+- 2026-12-08 — Logo: permitted; https://www.elkproducts.com/terms-conditions/ has no clause on logos or marks (disclaimer only); logo = https://www.elkproducts.com/wp-content/uploads/ELK_Logo-R.png (site header logo, 2x); holder ELK Products, Inc. read in the terms and the footer.
